@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffdf6;
+  --foreground: #1c1409;
+  --accent-surf: #1aa0c9;
+  --accent-chilli: #ff5b2e;
+  --accent-wattle: #f5c518;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surf: var(--accent-surf);
+  --color-chilli: var(--accent-chilli);
+  --color-wattle: var(--accent-wattle);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #050607;
+    --foreground: #f4f4ef;
+    --accent-surf: #38c5ee;
+    --accent-chilli: #ff784a;
+    --accent-wattle: #ffe066;
+  }
+}
+
+body {
+  background: radial-gradient(circle at top left, rgba(26, 160, 201, 0.25), transparent 50%),
+    radial-gradient(circle at bottom right, rgba(255, 91, 46, 0.2), transparent 55%),
+    var(--background);
+  color: var(--foreground);
+}
